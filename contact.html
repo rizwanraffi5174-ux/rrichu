@@ -1,0 +1,239 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Rizwan Raffi – electronics instrumentation student.">
+    <title>Contact | Rizwan Raffi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, 'Segoe UI', sans-serif;
+            background: #fefcf5;
+            color: #0f172a;
+        }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #0f172a;
+            color: white;
+            padding: 8px 12px;
+        }
+        .skip-link:focus { top: 0; outline: 3px solid #f97316; }
+        .main-nav {
+            position: sticky;
+            top: 0;
+            background: #1e293b;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 1rem 2rem;
+            z-index: 99;
+        }
+        .main-nav a {
+            color: #f1f5f9;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            padding: 0.3rem 0;
+        }
+        .main-nav a:hover, .main-nav a:focus { border-bottom-color: #f97316; color: #f97316; }
+        .main-nav .active { border-bottom-color: #f97316; color: #f97316; }
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #1e293b;
+            color: white;
+            padding: 0.7rem 1rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .back-to-top:hover, .back-to-top:focus { background: #f97316; color: #0f172a; outline: 2px solid #0f172a; }
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .contact-info {
+            flex: 1;
+            background: white;
+            padding: 1.8rem;
+            border-radius: 28px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .contact-info h2 {
+            font-size: 1.8rem;
+            border-left: 5px solid #f97316;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+        .contact-info p {
+            margin: 1rem 0;
+            font-size: 1rem;
+        }
+        .contact-info a {
+            color: #f97316;
+            text-decoration: none;
+        }
+        .contact-form {
+            flex: 2;
+            background: white;
+            padding: 2rem;
+            border-radius: 28px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border-radius: 20px;
+            border: 1px solid #cbd5e1;
+            font-family: inherit;
+            transition: 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: 3px solid #f97316;
+            border-color: #f97316;
+        }
+        .radio-group {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .radio-group label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-weight: normal;
+        }
+        .form-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        button {
+            background: #f97316;
+            border: none;
+            padding: 0.6rem 1.8rem;
+            border-radius: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+            color: #0f172a;
+        }
+        button[type="reset"] {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+        button:hover, button:focus {
+            background: #ea580c;
+            outline: 2px solid #0f172a;
+            color: white;
+        }
+        footer {
+            background: #0f172a;
+            text-align: center;
+            padding: 1.8rem;
+            margin-top: 3rem;
+            color: #cbd5e1;
+        }
+        footer a { color: #f97316; }
+        @media (max-width: 768px) {
+            .main-nav { gap: 1rem; padding: 0.8rem; }
+            .contact-wrapper { flex-direction: column; }
+            .radio-group { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-contact" class="skip-link">Skip to main content</a>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <main id="main-contact">
+        <div class="contact-wrapper">
+            <aside class="contact-info">
+                <h2>Let's Connect</h2>
+                <p>📧 <strong>Email:</strong> <a href="mailto:rizwan.raffi@example.com">rizwan.raffi@example.com</a></p>
+                <p>🔗 <strong>LinkedIn:</strong> <a href="#">linkedin.com/in/rizwanraffi</a></p>
+                <p>🐙 <strong>GitHub:</strong> <a href="#">github.com/rizwanraffi</a></p>
+                <p>📍 Kerala, India</p>
+                <p>Available for collaboration, internships, and innovative projects.</p>
+            </aside>
+
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">Inquiry Type</label>
+                        <select id="interest" name="interest">
+                            <option value="project">Project collaboration</option>
+                            <option value="internship">Internship opportunity</option>
+                            <option value="general">General question</option>
+                        </select>
+                    </div>
+                    <fieldset class="form-group">
+                        <legend>Preferred contact method:</legend>
+                        <div class="radio-group">
+                            <label><input type="radio" name="contact_method" value="email"> Email</label>
+                            <label><input type="radio" name="contact_method" value="linkedin"> LinkedIn</label>
+                            <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+                        </div>
+                    </fieldset>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell me about your idea..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label><input type="checkbox" name="newsletter"> Subscribe to my newsletter (tech & project updates)</label>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit">Send Message</button>
+                        <button type="reset">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Rizwan Raffi | Open to opportunities</p>
+        <p><a href="index.html">Home</a> | <a href="#">Credits</a></p>
+    </footer>
+    <a href="#" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>

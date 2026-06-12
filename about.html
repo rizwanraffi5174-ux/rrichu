@@ -1,0 +1,199 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Rizwan Raffi – electronics & instrumentation student, skills, and education.">
+    <title>About | Rizwan Raffi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+            background: #fefcf5;
+            color: #1e293b;
+            line-height: 1.5;
+        }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #0f3b5f;
+            color: white;
+            padding: 8px 12px;
+            text-decoration: none;
+            z-index: 100;
+        }
+        .skip-link:focus { top: 0; outline: 2px solid #ffb347; }
+        .main-nav {
+            position: sticky;
+            top: 0;
+            background: #0f172a;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 1rem 2rem;
+            z-index: 99;
+        }
+        .main-nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        .main-nav a:hover, .main-nav a:focus { border-bottom-color: #ffb347; color: #ffb347; }
+        .main-nav .active { border-bottom-color: #ffb347; color: #ffb347; }
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #0f172a;
+            color: white;
+            padding: 0.7rem 1rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            z-index: 100;
+        }
+        .back-to-top:hover, .back-to-top:focus { background: #ffb347; color: #0f172a; outline: 2px solid #0f172a; }
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .about-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            align-items: center;
+        }
+        .profile-round {
+            flex: 1;
+            text-align: center;
+        }
+        .profile-round img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffb347;
+            box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+        }
+        .bio {
+            flex: 2;
+            font-size: 1.1rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 32px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .bio p {
+            margin-bottom: 1rem;
+        }
+        .skills-section, .education-section {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #ffb347;
+            padding-left: 1rem;
+        }
+        .skills-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+        .skills-list li {
+            background: #eef2ff;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+        .edu-list {
+            list-style-type: square;
+            margin-left: 1.5rem;
+        }
+        .edu-list li {
+            margin: 0.5rem 0;
+            font-size: 1rem;
+        }
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 1.8rem;
+            margin-top: 2rem;
+        }
+        footer a { color: #ffb347; text-decoration: none; }
+        @media (max-width: 768px) {
+            .main-nav { gap: 1rem; padding: 0.8rem; }
+            .about-container { flex-direction: column; text-align: center; }
+            .bio { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main id="main">
+        <div class="about-container">
+            <div class="profile-round">
+                <img src="https://picsum.photos/id/91/300/300" alt="Rizwan Raffi profile photo">
+            </div>
+            <div class="bio">
+                <p>Hi, I'm <strong>Rizwan Raffi</strong>, an electronics and instrumentation enthusiast with a passion for embedded systems, industrial automation, and web technologies. I love building smart solutions that bridge hardware and software to solve real-world problems.</p>
+                <p>Currently pursuing my B.Tech, I enjoy working on sensors, microcontrollers, and designing intuitive dashboards. My goal is to innovate in the field of industrial IoT and process control.</p>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>SolidWorks</li>
+                <li>HTML & CSS</li>
+                <li>C Programming</li>
+                <li>Java</li>
+                <li>Arduino</li>
+                <li>STM32</li>
+                <li>PCB Design</li>
+            </ul>
+        </div>
+
+        <div class="education-section">
+            <h2>Education</h2>
+            <ul class="edu-list">
+                <li><strong>B.Tech in Electronics & Instrumentation</strong> – APJ Abdul Kalam Technological University (KTU), 2025–2029</li>
+                <li>Higher Secondary Education – Science with Computer Science, Kerala Board (2023–2025)</li>
+                <li>Certifications: Embedded Systems, Python for Engineers</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Rizwan Raffi | Built with semantic HTML & Flexbox</p>
+        <p><a href="contact.html">Get in touch</a> | <a href="#">Resume</a></p>
+    </footer>
+    <a href="#" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>
